@@ -77,7 +77,7 @@ if (frameUrl !== '' && frameUrl !== pageUrl) {	// Framed page scenario
 	// set up page link URLs
 	if (pageUrl != ''){
 		urlWkg = new URL(pageUrl);
-		if (urlWkg.hostname !== '') document.getElementById('pagehostname').textContent = ' on ' + urlWkg.hostname;
+		if (urlWkg.hostname !== '') document.getElementById('pagehostname').textContent = browser.i18n.getMessage('on') + urlWkg.hostname;
 		if (urlWkg.protocol == 'http:' || urlWkg.protocol == 'https:'){
 			if (urlWkg.search.length == 0) urlWkg.search = '?unsandboxcsp=';
 			else urlWkg.search += '&unsandboxcsp=';

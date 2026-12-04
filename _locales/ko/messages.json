@@ -1,0 +1,344 @@
+{
+  "options_for_save_webp_as_png_or_jpeg": {
+    "message": "WebP를 PNG 또는 JPEG로 저장 설정"
+  },
+  "menu_item_options": {
+    "message": "메뉴 항목 설정"
+  },
+  "save_changes": {
+    "message": "변경 사항 저장"
+  },
+  "action_performed_by_context_menu_item": {
+    "message": "우클릭 메뉴 항목의 동작:"
+  },
+  "plain_click": {
+    "message": "일반 클릭:"
+  },
+  "show_button_bar": {
+    "message": "버튼 표시줄 표시"
+  },
+  "save_in_png_format": {
+    "message": "PNG 형식으로 저장"
+  },
+  "save_in_jpeg_format_100_quality": {
+    "message": "JPEG 형식으로 저장 (품질 100%)"
+  },
+  "save_in_jpeg_format_92_quality": {
+    "message": "JPEG 형식으로 저장 (품질 92%)"
+  },
+  "save_in_jpeg_format_85_quality": {
+    "message": "JPEG 형식으로 저장 (품질 85%)"
+  },
+  "save_in_jpeg_format_80_quality": {
+    "message": "JPEG 형식으로 저장 (품질 80%)"
+  },
+  "save_in_jpeg_format_75_quality": {
+    "message": "JPEG 형식으로 저장 (품질 75%)"
+  },
+  "copy_to_clipboard_in_png_format": {
+    "message": "PNG 형식으로 클립보드에 복사"
+  },
+  "re_request_as_ie_11": {
+    "message": "IE 11로 다시 요청"
+  },
+  "shift_click": {
+    "message": "Shift+클릭:"
+  },
+  "ctrl_click": {
+    "message": "Ctrl+클릭*:"
+  },
+  "on_mac_command_click": {
+    "message": "Mac에서는 Command+클릭"
+  },
+  "button_bar_options": {
+    "message": "버튼 표시줄 설정"
+  },
+  "download_buttons_to_display": {
+    "message": "표시할 다운로드 버튼:"
+  },
+  "copy_to_clipboard_as_png": {
+    "message": "PNG로 클립보드에 복사"
+  },
+  "save_as_ie_11": {
+    "message": "IE 11로 저장"
+  },
+  "animated_webp_via_ezgif_com": {
+    "message": "움직이는 WebP (ezgif.com 이용)"
+  },
+  "auto_close_and_auto_open": {
+    "message": "자동 닫기 및 자동 열기:"
+  },
+  "remove_bar_after_downloading_image": {
+    "message": "이미지 다운로드 후 표시줄 닫기"
+  },
+  "open_bar_automatically_on_stand_alone_web_images": {
+    "message": "단독 이미지 페이지에서 표시줄 자동 열기"
+  },
+  "image_webp_and_image_avif_only": {
+    "message": "image/webp 및 image/avif만"
+  },
+  "color_scheme_and_font_size": {
+    "message": "색상 테마 및 글자 크기:"
+  },
+  "light_background": {
+    "message": "밝은 배경"
+  },
+  "dark_background": {
+    "message": "어두운 배경"
+  },
+  "button_text": {
+    "message": "버튼 글자:"
+  },
+  "info_panel_text": {
+    "message": "정보 패널 글자:"
+  },
+  "save_dialog_autosave_options": {
+    "message": "저장 대화 상자 및 자동 저장 설정"
+  },
+  "show_save_as_dialog_each_time": {
+    "message": "매번 다른 이름으로 저장 대화 상자 표시:"
+  },
+  "yes": {
+    "message": "예"
+  },
+  "no_auto_save": {
+    "message": "아니요 (자동 저장)"
+  },
+  "follow_my_general_setting_for_downloads": {
+    "message": "Firefox의 일반 다운로드 설정 따르기"
+  },
+  "save_path_options": {
+    "message": "저장 경로 설정"
+  },
+  "initial_or_autosave_folder_under_your_regular_firefox_downloads_folder": {
+    "message": "Firefox 기본 다운로드 폴더 내 초기 저장 또는 자동 저장 폴더:"
+  },
+  "let_firefox_choose_autosave_downloads_folder": {
+    "message": "Firefox에서 선택 (자동 저장 시 다운로드 폴더)"
+  },
+  "save_webp_sub_folder": {
+    "message": "Save_webP 하위 폴더"
+  },
+  "future_version_custom_folder_name": {
+    "message": "[향후 버전] 사용자 지정 폴더 이름:"
+  },
+  "create_subfolders": {
+    "message": "하위 폴더 만들기:"
+  },
+  "no_thanks": {
+    "message": "만들지 않음"
+  },
+  "each_day": {
+    "message": "날짜별"
+  },
+  "each_site_main_host_name": {
+    "message": "사이트별 (주 호스트 이름)"
+  },
+  "each_site_image_server_name": {
+    "message": "사이트별 (이미지 서버 이름)"
+  },
+  "file_name_options": {
+    "message": "파일 이름 설정"
+  },
+  "add_to_file_name": {
+    "message": "파일 이름에 추가:"
+  },
+  "original_extension_e_g_png": {
+    "message": "원본 확장자 (예: _png)"
+  },
+  "jpeg_quality_e_g_92": {
+    "message": "JPEG 품질 (예: _92)"
+  },
+  "download_date": {
+    "message": "다운로드 날짜"
+  },
+  "download_time": {
+    "message": "다운로드 시간"
+  },
+  "main_site_host_name": {
+    "message": "(주 사이트 호스트 이름)"
+  },
+  "image_server_host_name": {
+    "message": "[이미지 서버 호스트 이름]"
+  },
+  "download_history_privacy_options": {
+    "message": "다운로드 기록 개인정보 보호 설정"
+  },
+  "keep_saves_from_private_windows_private": {
+    "message": "사생활 보호 창의 저장 기록을 비공개로 유지:"
+  },
+  "yes_only_show_in_private_window_downloads": {
+    "message": "예, 사생활 보호 창의 다운로드에만 표시"
+  },
+  "no_show_in_regular_downloads": {
+    "message": "아니요, 일반 다운로드에도 표시"
+  },
+  "error_handling_options": {
+    "message": "오류 처리 설정"
+  },
+  "when_firefox_won_t_inject_a_critical_script_into_a_page": {
+    "message": "Firefox가 페이지에 필요한 스크립트 삽입을 허용하지 않을 때:"
+  },
+  "open_a_popup_window_with_options": {
+    "message": "대체 옵션을 팝업 창으로 열기"
+  },
+  "open_a_tab_with_options": {
+    "message": "대체 옵션을 탭으로 열기"
+  },
+  "notification_only": {
+    "message": "알림만 표시"
+  },
+  "fail_silently_like_version_1_4_and_earlier": {
+    "message": "오류를 표시하지 않음 (버전 1.4 이하와 동일)"
+  },
+  "keep_popup_tab_open_after_choosing_a_link": {
+    "message": "링크 선택 후 팝업 또는 탭 유지"
+  },
+  "host_permission_error_1_5": {
+    "message": "호스트 권한 오류 1.5"
+  },
+  "permission_to_inject_script_was_denied": {
+    "message": "스크립트 삽입 권한이 거부되었습니다"
+  },
+  "open_the_image_in_a_new_tab": {
+    "message": "새 탭에서 이미지 열기"
+  },
+  "maybe_image_server_isn_t_restricted": {
+    "message": "(이미지 서버에는 제한이 없을 수 있습니다.)"
+  },
+  "send_the_image_url_to_ezgif_for_png_conversion": {
+    "message": "PNG 변환을 위해 이미지 URL을 Ezgif에 전송"
+  },
+  "send_the_image_url_to_ezgif_for_jpg_conversion": {
+    "message": "JPG 변환을 위해 이미지 URL을 Ezgif에 전송"
+  },
+  "if_this_is_not_a_mozilla_page_it_might_be_sandboxed_using_content_security_": {
+    "message": "Mozilla 페이지가 아니라면 콘텐츠 보안 정책(CSP)에 의해 샌드박스가 적용되었을 수 있습니다. (다른 확장 기능과 충돌할 수 있습니다.)"
+  },
+  "download_the_image_masquerading_as_internet_explorer_11": {
+    "message": "Internet Explorer 11로 가장하여 이미지 다운로드"
+  },
+  "re_request_the_page_without_csp_sandbox": {
+    "message": "CSP의 sandbox 지시문 없이 페이지 다시 요청"
+  },
+  "re_request_the_image_without_csp_sandbox": {
+    "message": "CSP의 sandbox 지시문 없이 이미지 다시 요청"
+  },
+  "permission_to_inject_script_was_denied_2": {
+    "message": "스크립트 삽입 권한이 거부되었습니다!"
+  },
+  "menu_was_activated_within_a_framed_page_try_right_click_this_frame_open_fra": {
+    "message": "프레임 내부에서 메뉴를 실행했습니다. 마우스 오른쪽 버튼을 클릭한 후 이 프레임 > 새 탭에서 프레임 열기를 선택하여 확장 기능을 사용할 수 있는지 확인하세요."
+  },
+  "add_on_options": {
+    "message": "확장 기능 설정:"
+  },
+  "choose_between_popup_tab_simple_notification_or_silent_failure_and_configur": {
+    "message": "팝업, 탭, 알림만 표시 또는 오류 표시 안 함 중에서 선택하고 자동 닫기를 설정하세요:"
+  },
+  "open_settings": {
+    "message": "설정 열기"
+  },
+  "need_to_grant_notifications_permission": {
+    "message": "(알림 권한을 허용해야 합니다)"
+  },
+  "permission_previously_granted": {
+    "message": "(이미 권한이 허용되었습니다)"
+  },
+  "on": {
+    "message": " - "
+  },
+  "save_webp_as": {
+    "message": "WebP를 다른 형식으로 저장..."
+  },
+  "re_request_as_legacy_browser_ie_11": {
+    "message": "기존 브라우저 IE 11로 다시 요청"
+  },
+  "send_url_to_ezgif": {
+    "message": "ezGIF에 URL 전송"
+  },
+  "close_bar": {
+    "message": "표시줄 닫기"
+  },
+  "an_error_occurred_while_saving_the_image_file_error_message": {
+    "message": "이미지 파일 저장 중 오류가 발생했습니다. 오류 메시지: "
+  },
+  "parameters": {
+    "message": ". 매개변수: "
+  },
+  "an_error_occurred_while_saving_the_image": {
+    "message": "이미지 저장 중 오류가 발생했습니다: "
+  },
+  "an_error_occurred_while_writing_the_image_to_the_clipboard": {
+    "message": "이미지를 클립보드에 복사하는 중 오류가 발생했습니다: "
+  },
+  "an_error_occurred_writing_to_the_clipboard": {
+    "message": "클립보드에 쓰는 중 오류가 발생했습니다: "
+  },
+  "send_image_url_to_ezgif_com_for_conversion_to_animated_gif": {
+    "message": "움직이는 GIF로 변환하기 위해 이미지 URL을 ezgif.com에 전송하시겠습니까?"
+  },
+  "url_has_a_gif_gifv_extension_send_image_url_to_ezgif_com_for_conversion_to_": {
+    "message": "URL의 확장자가 .gif 또는 .gifv입니다. 그래도 움직이는 GIF로 변환하기 위해 이미지 URL을 ezgif.com에 전송하시겠습니까?"
+  },
+  "wrong_file_type": {
+    "message": "지원하지 않는 파일 형식입니다."
+  },
+  "hmm_sorry_problem": {
+    "message": "오류가 발생했습니다."
+  },
+  "location": {
+    "message": "위치: "
+  },
+  "type": {
+    "message": "형식: "
+  },
+  "type_unknown": {
+    "message": "형식: (알 수 없음)"
+  },
+  "dimensions": {
+    "message": "해상도: "
+  },
+  "scaled_to": {
+    "message": " (표시 크기: "
+  },
+  "size": {
+    "message": "크기: "
+  },
+  "alt_text": {
+    "message": "대체 텍스트: "
+  },
+  "sorry_but_i_did_not_recognize_the_desired_format_from": {
+    "message": "요청한 형식을 인식할 수 없습니다: "
+  },
+  "prefer_no_automatic_display_click_the_options_gear_button_to_manage_the_aut": {
+    "message": "자동 표시를 원하지 않으면 설정(톱니바퀴) 버튼에서 자동 열기를 변경하세요."
+  },
+  "content_script_blocked": {
+    "message": "콘텐츠 스크립트 차단됨!"
+  },
+  "resticted_mozilla_site_or_sandboxed_page_for_workarounds_choose_popup_in_th": {
+    "message": "접근이 제한된 Mozilla 사이트 또는 샌드박스 페이지입니다. 대체 방법은 확장 기능 설정에서 팝업을 선택하세요."
+  },
+  "apologies_but_it_didn_t_work_firefox_says": {
+    "message": "작업을 완료하지 못했습니다. Firefox 오류: "
+  },
+  "apologies_but_the_quick_save_didn_t_work_firefox_says": {
+    "message": "빠른 저장에 실패했습니다. Firefox 오류: "
+  },
+  "save_webp_as_png_or_jpeg": {
+    "message": "WebP를 PNG 또는 JPEG로 저장"
+  },
+  "convert_webp_images_to_png_or_jpeg_with_choice_of_quality_for_downloading_r": {
+    "message": "WebP 이미지를 PNG 또는 JPEG(품질 선택 가능)로 변환하여 다운로드합니다. 우클릭 메뉴에서 이미지 위에 형식 선택 버튼을 표시합니다."
+  },
+  "size_not_accessible": {
+    "message": "(접근할 수 없음)"
+  },
+  "clipboard_permission_required": {
+    "message": "'클립보드에 데이터 입력' 권한이 필요합니다. 톱니바퀴 버튼을 눌러 설정을 열고 권한 탭에서 해당 권한을 허용하세요."
+  },
+  "options_for_save_webp_as_png_or_jpeg_version": {
+    "message": "WebP를 PNG 또는 JPEG로 저장 설정 v1.5.5"
+  }
+}

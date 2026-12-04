@@ -1,41 +1,42 @@
 {
     "manifest_version": 2,
-    "name": "Save webP as PNG or JPEG",
-    "description": "Convert webP images to PNG or JPEG (with choice of quality) for downloading. Right-click context menu calls up format options overlaid on the image.",
+    "name": "__MSG_save_webp_as_png_or_jpeg__",
+    "description": "__MSG_convert_webp_images_to_png_or_jpeg_with_choice_of_quality_for_downloading_r__",
     "version": "1.5.5",
-	"browser_specific_settings": {
-		"gecko": {
-			"id": "savewebpas@jeffersonscher.com",
-			"strict_min_version": "63.0"
-		}
-	},
-	"developer": {
-		"name": "Jefferson \"jscher2000\" Scher",
-		"url": "https://github.com/jscher2000/"
-	},
-	"background": {
-		"scripts": [
-			"fmtbtns.js",
-			"save-webp-as-webrequest.js"
-		]
-	},
-	"permissions": [
-		"<all_urls>",
-		"downloads",
-		"menus",
-		"storage",
-		"webRequest",
-		"webRequestBlocking"
-	],
-	"optional_permissions": [
-		"clipboardWrite",
-		"notifications"
-	],
-	"icons": {
-		"128": "img/smiley128.png"
-	},
-	"options_ui": {
-		"page": "options.html",
-		"browser_style": true
-	}
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "savewebpas@jeffersonscher.com",
+            "strict_min_version": "63.0"
+        }
+    },
+    "developer": {
+        "name": "Jefferson \"jscher2000\" Scher",
+        "url": "https://github.com/jscher2000/"
+    },
+    "background": {
+        "scripts": [
+            "fmtbtns.js",
+            "save-webp-as-webrequest.js"
+        ]
+    },
+    "permissions": [
+        "<all_urls>",
+        "downloads",
+        "menus",
+        "storage",
+        "webRequest",
+        "webRequestBlocking"
+    ],
+    "optional_permissions": [
+        "clipboardWrite",
+        "notifications"
+    ],
+    "icons": {
+        "128": "img/smiley128.png"
+    },
+    "options_ui": {
+        "page": "options.html",
+        "browser_style": true
+    },
+    "default_locale": "en"
 }
