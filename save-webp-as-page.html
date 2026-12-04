@@ -1,33 +1,33 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <link rel="stylesheet" href="save-webp-as-page.css" type="text/css">
-<title data-i18n="host_permission_error_1_5">Host Permission Error 1.5</title>
+<title data-i18n="host_permission_error_1_5">호스트 권한 오류 1.5</title>
 </head>
 <body>
 <div id="general">
-<p><strong><span data-i18n="permission_to_inject_script_was_denied">Permission to inject script was denied</span><span id="pagehostname"></span>!</strong></p>
+<p><strong><span data-i18n="permission_to_inject_script_was_denied">스크립트 삽입 권한이 거부되었습니다</span><span id="pagehostname"></span>!</strong></p>
 <ul>
-	<li><a href="" id="OpenNewTab" target="_blank"><span data-i18n="open_the_image_in_a_new_tab">Open the image in a new tab</span></a> <span data-i18n="maybe_image_server_isn_t_restricted">(maybe image server isn't restricted?)</span></li>
-	<li><form method="post" action="https://ezgif.com/webp-to-png" target="_blank"><a href="" id="EzgifPNG"><span data-i18n="send_the_image_url_to_ezgif_for_png_conversion">Send the image URL to Ezgif for PNG conversion</span></a><input type="hidden" name="new-image-url" value=""></form></li>
-	<li><form method="post" action="https://ezgif.com/webp-to-jpg" target="_blank"><a href="" id="EzgifJPG"><span data-i18n="send_the_image_url_to_ezgif_for_jpg_conversion">Send the image URL to Ezgif for JPG conversion</span></a><input type="hidden" name="new-image-url" value=""></form></li>
+	<li><a href="" id="OpenNewTab" target="_blank" data-i18n="open_the_image_in_a_new_tab">새 탭에서 이미지 열기</a> <span data-i18n="maybe_image_server_isn_t_restricted">(이미지 서버에는 제한이 없을 수 있습니다.)</span></li>
+	<li><form method="post" action="https://ezgif.com/webp-to-png" target="_blank"><a href="" id="EzgifPNG" data-i18n="send_the_image_url_to_ezgif_for_png_conversion">PNG 변환을 위해 이미지 URL을 Ezgif에 전송</a><input type="hidden" name="new-image-url" value=""></form></li>
+	<li><form method="post" action="https://ezgif.com/webp-to-jpg" target="_blank"><a href="" id="EzgifJPG" data-i18n="send_the_image_url_to_ezgif_for_jpg_conversion">JPG 변환을 위해 이미지 URL을 Ezgif에 전송</a><input type="hidden" name="new-image-url" value=""></form></li>
 </ul>
-<p><span data-i18n="if_this_is_not_a_mozilla_page_it_might_be_sandboxed_using_content_security_">If this is not a Mozilla page, it might be "sandboxed" using Content Security Policy. (Fixes subject to potential conflicts with other extensions.)</span></p>
+<p><span data-i18n="if_this_is_not_a_mozilla_page_it_might_be_sandboxed_using_content_security_">Mozilla 페이지가 아니라면 콘텐츠 보안 정책(CSP)에 의해 샌드박스가 적용되었을 수 있습니다. (다른 확장 기능과 충돌할 수 있습니다.)</span></p>
 <ul>
-	<li><a href="" id="tryAsIE" target="_blank"><span data-i18n="download_the_image_masquerading_as_internet_explorer_11">Download the image masquerading as Internet Explorer 11</span></a></li>
-	<li><a href="" id="sandboxPage" target="_blank"><span data-i18n="re_request_the_page_without_csp_sandbox">Re-request the page without CSP: sandbox</span></a></li>
-	<li><a href="" id="sandboxImage" target="_blank"><span data-i18n="re_request_the_image_without_csp_sandbox">Re-request the image without CSP: sandbox</span></a></li>
+	<li><a href="" id="tryAsIE" target="_blank" data-i18n="download_the_image_masquerading_as_internet_explorer_11">Internet Explorer 11로 가장하여 이미지 다운로드</a></li>
+	<li><a href="" id="sandboxPage" target="_blank" data-i18n="re_request_the_page_without_csp_sandbox">CSP의 sandbox 지시문 없이 페이지 다시 요청</a></li>
+	<li><a href="" id="sandboxImage" target="_blank" data-i18n="re_request_the_image_without_csp_sandbox">CSP의 sandbox 지시문 없이 이미지 다시 요청</a></li>
 </ul>
 </div>
 
 <div id="framed">
-<p><strong><span data-i18n="permission_to_inject_script_was_denied_2">Permission to inject script was denied!</span></strong> </p>
-<p><span data-i18n="menu_was_activated_within_a_framed_page_try_right_click_this_frame_open_fra">Menu was activated within a framed page. Try right-click > This Frame > Open Frame in New Tab and see whether you can use the add-on there.</span></p>
+<p><strong><span data-i18n="permission_to_inject_script_was_denied_2">스크립트 삽입 권한이 거부되었습니다!</span></strong> </p>
+<p><span data-i18n="menu_was_activated_within_a_framed_page_try_right_click_this_frame_open_fra">프레임 내부에서 메뉴를 실행했습니다. 마우스 오른쪽 버튼을 클릭한 후 이 프레임 &gt; 새 탭에서 프레임 열기를 선택하여 확장 기능을 사용할 수 있는지 확인하세요.</span></p>
 </div>
 
 <div id="info">
-<p><em><span data-i18n="add_on_options">Add-on Options:</span></em> <span data-i18n="choose_between_popup_tab_simple_notification_or_silent_failure_and_configur">Choose between popup, tab, simple notification, or silent failure, and configure auto-closing:</span> <button id="options" title="Open Settings" data-i18n-title="open_settings">⚙️</button></p>
+<p><em><span data-i18n="add_on_options">확장 기능 설정:</span></em> <span data-i18n="choose_between_popup_tab_simple_notification_or_silent_failure_and_configur">팝업, 탭, 알림만 표시 또는 오류 표시 안 함 중에서 선택하고 자동 닫기를 설정하세요:</span> <button id="options" title="설정 열기" data-i18n-title="open_settings">⚙️</button></p>
 </div>
 <script src="localize.js"></script>
 <script type="text/javascript" src="save-webp-as-page.js"></script>
