@@ -397,7 +397,7 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 						p = document.createElement('p');
 						p.appendChild(document.createTextNode(infotext));
 						di.appendChild(p);
-						var sz = '(Not accessible)';
+						var sz = ${JSON.stringify(browser.i18n.getMessage('size_not_accessible'))};
 						if (window.performance){
 							var imgp = performance.getEntriesByName(u.href);
 							if (imgp && imgp.length > 0 && imgp[0].decodedBodySize > 0){
@@ -804,7 +804,7 @@ function standAloneBar(oTab, elSelector){
 						p = document.createElement('p');
 						p.appendChild(document.createTextNode(infotext));
 						di.appendChild(p);
-						var sz = '(Not accessible)';
+						var sz = ${JSON.stringify(browser.i18n.getMessage('size_not_accessible'))};
 						if (window.performance){
 							var imgp = performance.getEntriesByName(u.href);
 							if (imgp && imgp.length > 0 && imgp[0].decodedBodySize > 0){
@@ -1046,7 +1046,7 @@ function handleMessage(request, sender, sendResponse){
 			} else {
 				sendResponse({
 					succeeded: false,
-					result: "Need the 'Input data to the clipboard' permission. Click the gear/wheel button to open Options, then click over to Permissions to grant this one.", 
+					result: browser.i18n.getMessage('clipboard_permission_required'), 
 					params: ""
 				});
 			}

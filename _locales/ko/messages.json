@@ -1,7 +1,4 @@
 {
-  "options_for_save_webp_as_png_or_jpeg_v1_5_4": {
-    "message": "WebP를 PNG 또는 JPEG로 저장 설정 v1.5.4"
-  },
   "options_for_save_webp_as_png_or_jpeg": {
     "message": "WebP를 PNG 또는 JPEG로 저장 설정"
   },
@@ -334,5 +331,14 @@
   },
   "convert_webp_images_to_png_or_jpeg_with_choice_of_quality_for_downloading_r": {
     "message": "WebP 이미지를 PNG 또는 JPEG(품질 선택 가능)로 변환하여 다운로드합니다. 우클릭 메뉴에서 이미지 위에 형식 선택 버튼을 표시합니다."
+  },
+  "size_not_accessible": {
+    "message": "(접근할 수 없음)"
+  },
+  "clipboard_permission_required": {
+    "message": "'클립보드에 데이터 입력' 권한이 필요합니다. 톱니바퀴 버튼을 눌러 설정을 열고 권한 탭에서 해당 권한을 허용하세요."
+  },
+  "options_for_save_webp_as_png_or_jpeg_version": {
+    "message": "WebP를 PNG 또는 JPEG로 저장 설정 v1.5.5"
   }
 }

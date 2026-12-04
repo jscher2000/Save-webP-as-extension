@@ -1,7 +1,4 @@
 {
-  "options_for_save_webp_as_png_or_jpeg_v1_5_4": {
-    "message": "Options for Save webP as PNG or JPEG v1.5.4"
-  },
   "options_for_save_webp_as_png_or_jpeg": {
     "message": "Options for Save webP as PNG or JPEG"
   },
@@ -334,5 +331,14 @@
   },
   "convert_webp_images_to_png_or_jpeg_with_choice_of_quality_for_downloading_r": {
     "message": "Convert webP images to PNG or JPEG (with choice of quality) for downloading. Right-click context menu calls up format options overlaid on the image."
+  },
+  "size_not_accessible": {
+    "message": "(Not accessible)"
+  },
+  "clipboard_permission_required": {
+    "message": "Need the 'Input data to the clipboard' permission. Click the gear/wheel button to open Options, then click over to Permissions to grant this one."
+  },
+  "options_for_save_webp_as_png_or_jpeg_version": {
+    "message": "Options for Save webP as PNG or JPEG v1.5.5"
   }
 }
