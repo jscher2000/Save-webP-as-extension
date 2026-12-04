@@ -3,32 +3,33 @@
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <link rel="stylesheet" href="save-webp-as-page.css" type="text/css">
-<title>Host Permission Error 1.5</title>
+<title data-i18n="host_permission_error_1_5">Host Permission Error 1.5</title>
 </head>
 <body>
 <div id="general">
-<p><strong>Permission to inject script was denied<span id="pagehostname"></span>!</strong></p>
+<p><strong><span data-i18n="permission_to_inject_script_was_denied">Permission to inject script was denied</span><span id="pagehostname"></span>!</strong></p>
 <ul>
-	<li><a href="" id="OpenNewTab" target="_blank">Open the image in a new tab</a> (maybe image server isn't restricted?)</li>
-	<li><form method="post" action="https://ezgif.com/webp-to-png" target="_blank"><a href="" id="EzgifPNG">Send the image URL to Ezgif for PNG conversion</a><input type="hidden" name="new-image-url" value=""></form></li>
-	<li><form method="post" action="https://ezgif.com/webp-to-jpg" target="_blank"><a href="" id="EzgifJPG">Send the image URL to Ezgif for JPG conversion</a><input type="hidden" name="new-image-url" value=""></form></li>
+	<li><a href="" id="OpenNewTab" target="_blank"><span data-i18n="open_the_image_in_a_new_tab">Open the image in a new tab</span></a> <span data-i18n="maybe_image_server_isn_t_restricted">(maybe image server isn't restricted?)</span></li>
+	<li><form method="post" action="https://ezgif.com/webp-to-png" target="_blank"><a href="" id="EzgifPNG"><span data-i18n="send_the_image_url_to_ezgif_for_png_conversion">Send the image URL to Ezgif for PNG conversion</span></a><input type="hidden" name="new-image-url" value=""></form></li>
+	<li><form method="post" action="https://ezgif.com/webp-to-jpg" target="_blank"><a href="" id="EzgifJPG"><span data-i18n="send_the_image_url_to_ezgif_for_jpg_conversion">Send the image URL to Ezgif for JPG conversion</span></a><input type="hidden" name="new-image-url" value=""></form></li>
 </ul>
-<p>If this is not a Mozilla page, it might be "sandboxed" using Content Security Policy. (Fixes subject to potential conflicts with other extensions.)</p>
+<p><span data-i18n="if_this_is_not_a_mozilla_page_it_might_be_sandboxed_using_content_security_">If this is not a Mozilla page, it might be "sandboxed" using Content Security Policy. (Fixes subject to potential conflicts with other extensions.)</span></p>
 <ul>
-	<li><a href="" id="tryAsIE" target="_blank">Download the image masquerading as Internet Explorer 11</a></li>
-	<li><a href="" id="sandboxPage" target="_blank">Re-request the page without CSP: sandbox</a></li>
-	<li><a href="" id="sandboxImage" target="_blank">Re-request the image without CSP: sandbox</a></li>
+	<li><a href="" id="tryAsIE" target="_blank"><span data-i18n="download_the_image_masquerading_as_internet_explorer_11">Download the image masquerading as Internet Explorer 11</span></a></li>
+	<li><a href="" id="sandboxPage" target="_blank"><span data-i18n="re_request_the_page_without_csp_sandbox">Re-request the page without CSP: sandbox</span></a></li>
+	<li><a href="" id="sandboxImage" target="_blank"><span data-i18n="re_request_the_image_without_csp_sandbox">Re-request the image without CSP: sandbox</span></a></li>
 </ul>
 </div>
 
 <div id="framed">
-<p><strong>Permission to inject script was denied!</strong> </p>
-<p>Menu was activated within a framed page. Try right-click > This Frame > Open Frame in New Tab and see whether you can use the add-on there.</p>
+<p><strong><span data-i18n="permission_to_inject_script_was_denied_2">Permission to inject script was denied!</span></strong> </p>
+<p><span data-i18n="menu_was_activated_within_a_framed_page_try_right_click_this_frame_open_fra">Menu was activated within a framed page. Try right-click > This Frame > Open Frame in New Tab and see whether you can use the add-on there.</span></p>
 </div>
 
 <div id="info">
-<p><em>Add-on Options:</em> Choose between popup, tab, simple notification, or silent failure, and configure auto-closing: <button id="options" title="Open Settings">⚙️</button></p>
+<p><em><span data-i18n="add_on_options">Add-on Options:</span></em> <span data-i18n="choose_between_popup_tab_simple_notification_or_silent_failure_and_configur">Choose between popup, tab, simple notification, or silent failure, and configure auto-closing:</span> <button id="options" title="Open Settings" data-i18n-title="open_settings">⚙️</button></p>
 </div>
+<script src="localize.js"></script>
 <script type="text/javascript" src="save-webp-as-page.js"></script>
 </body>
 </html>

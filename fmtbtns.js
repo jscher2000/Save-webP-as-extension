@@ -106,7 +106,7 @@ if (browser.runtime.PlatformOs == 'win') sep = '\\';
 // Right-click context menu entry
 browser.menus.create({
 	id: 'saveWebPas',
-	title: 'Save webP as...',
+	title: browser.i18n.getMessage('save_webp_as'),
 	contexts: ['image']
 });
 // Inject styles and content script for right-clicked image
@@ -145,12 +145,12 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 		if (oPrefs.btnjpg85 == true) btns.push({params: 'j,0.85', label: 'JPG', span: '85%'});
 		if (oPrefs.btnjpg80 == true) btns.push({params: 'j,0.80', label: 'JPG', span: '80%'});
 		if (oPrefs.btnjpg75 == true) btns.push({params: 'j,0.75', label: 'JPG', span: '75%'});
-		if (oPrefs.btncopy == true) btns.push({params: 'cop', label: '📋', span: null, title: 'Copy to Clipboard in PNG format'});
-		if (oPrefs.btnsaveasie == true) btns.push({params: 'rr', label: '💾', span: 'IE', title: 'Re-request as legacy browser IE 11'});
-		if (oPrefs.btnanigif == true) btns.push({params: 'anigif', label: 'GIF(V)', span: null, title: 'Send URL to ezGIF'});
+		if (oPrefs.btncopy == true) btns.push({params: 'cop', label: '📋', span: null, title: browser.i18n.getMessage('copy_to_clipboard_in_png_format')});
+		if (oPrefs.btnsaveasie == true) btns.push({params: 'rr', label: '💾', span: 'IE', title: browser.i18n.getMessage('re_request_as_legacy_browser_ie_11')});
+		if (oPrefs.btnanigif == true) btns.push({params: 'anigif', label: 'GIF(V)', span: null, title: browser.i18n.getMessage('send_url_to_ezgif')});
 		btns.push({params: 'info', label: 'ℹ️', span: null});
-		btns.push({params: 'options', label: '⚙️', span: null, title: 'Open Settings'});
-		btns.push({params: 'close', label: 'X', span: null, title: 'Close bar'});
+		btns.push({params: 'options', label: '⚙️', span: null, title: browser.i18n.getMessage('open_settings')});
+		btns.push({params: 'close', label: 'X', span: null, title: browser.i18n.getMessage('close_bar')});
 		
 		browser.tabs.insertCSS({
 				file: cssfile,
@@ -241,11 +241,11 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 									})
 									.then((resp) => {
 										if (resp.succeeded == false && resp.result != 'Download canceled by the user'){
-											window.alert('An error occurred while saving the image file. Error message: ' + resp.result + '. Parameters: ' + resp.params);
+											window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_saving_the_image_file_error_message'))} + resp.result + ${JSON.stringify(browser.i18n.getMessage('parameters'))} + resp.params);
 										}
 										if (autoclose) convbtn_${menuInfo.targetElementId}(null); // remove the bar
 									})
-									.catch((err) => {window.alert('An error occurred while saving the image: '+err.message);});
+									.catch((err) => {window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_saving_the_image'))}+err.message);});
 								} else {
 									// Send ArrayBuffer of blob to background script for saving to clipboard
 									blob.arrayBuffer().then((arrbuff) => {
@@ -260,10 +260,10 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 												else cbtn.classList.add('failure');
 											}
 											if (resp.succeeded == false){
-												window.alert('An error occurred while writing the image to the clipboard: ' + resp.result);
+												window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_writing_the_image_to_the_clipboard'))} + resp.result);
 											}
 											if (autoclose) convbtn_${menuInfo.targetElementId}(null); // remove the bar
-										}).catch((err) => {window.alert('An error occurred writing to the clipboard: '+err.message);});	
+										}).catch((err) => {window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_writing_to_the_clipboard'))}+err.message);});	
 									});
 								}
 							}, fmt, qual);
@@ -303,21 +303,21 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 								convert_${menuInfo.targetElementId}(w, u.hostname, pathnm, 'image/png', 'copy2clip', 1);
 							} else if (params[0] == 'anigif'){
 								if (pathnm.slice(-5).toLowerCase() == '.webp'){
-									if (confirm('Send image URL to ezgif.com for conversion to animated GIF?')){
+									if (confirm(${JSON.stringify(browser.i18n.getMessage('send_image_url_to_ezgif_com_for_conversion_to_animated_gif'))})){
 										browser.runtime.sendMessage({"newtab": {
 												url: 'https://ezgif.com/webp-to-gif?url='+u
 											}
 										});
 									} 
 								} else if (pathnm.slice(-4).toLowerCase() == '.gif' || pathnm.slice(-5).toLowerCase() == '.gifv') {
-									if (confirm('URL has a .gif/.gifv extension. Send image URL to ezgif.com for conversion to animated GIF anyway?')){
+									if (confirm(${JSON.stringify(browser.i18n.getMessage('url_has_a_gif_gifv_extension_send_image_url_to_ezgif_com_for_conversion_to_'))})){
 										browser.runtime.sendMessage({"newtab": {
 												url: 'https://ezgif.com/webp-to-gif?url='+u
 											}
 										});
 									} 
 								} else {
-									alert('Wrong file type??');
+									alert(${JSON.stringify(browser.i18n.getMessage('wrong_file_type'))});
 								}
 							} else if (params[0] == 'info'){
 								var infodiv = document.getElementById('info_${menuInfo.targetElementId}');
@@ -326,7 +326,7 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 									else infodiv.style.display = '';
 									browser.runtime.sendMessage({"toggleinfo": infodiv.style.display});
 								} else {
-									alert('Hmm, sorry, problem.');
+									alert(${JSON.stringify(browser.i18n.getMessage('hmm_sorry_problem'))});
 								}
 							} else if (params[0] == 'options'){
 								browser.runtime.sendMessage({"options": "show"});
@@ -378,20 +378,20 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 						di.id = 'info_${menuInfo.targetElementId}'; 
 						di.className = 'saveWebPasInfo';
 						var p = document.createElement('p');
-						p.appendChild(document.createTextNode('Location: ' + u.href));
+						p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('location'))} + u.href));
 						di.appendChild(p);
 						p = document.createElement('p');
 						if (docct.indexOf('image/') === 0){ // stand-alone
-							p.appendChild(document.createTextNode('Type: ' + document.contentType.slice(document.contentType.indexOf('/')+1).toUpperCase() + ' (document.contentType=' + document.contentType + ')'));
+							p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('type'))} + document.contentType.slice(document.contentType.indexOf('/')+1).toUpperCase() + ' (document.contentType=' + document.contentType + ')'));
 						} else { //inline
-							p.appendChild(document.createTextNode('Type: (unknown)'));
+							p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('type_unknown'))}));
 							if (!expandinfo) di.style.display = 'none';
 						}
 						di.appendChild(p);
-						var infotext = 'Dimensions: ' + w.naturalWidth + 'px × ' + w.naturalHeight + 'px';
+						var infotext = ${JSON.stringify(browser.i18n.getMessage('dimensions'))} + w.naturalWidth + 'px × ' + w.naturalHeight + 'px';
 						if (docct.indexOf('image/') === -1){
 							if (w.width != w.naturalWidth || w.height != w.naturalHeight){
-								infotext += ' (Scaled to: ' + w.width + 'px × ' + w.height + 'px)';
+								infotext += ${JSON.stringify(browser.i18n.getMessage('scaled_to'))} + w.width + 'px × ' + w.height + 'px)';
 							}
 						}
 						p = document.createElement('p');
@@ -406,12 +406,12 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 							}
 						}
 						p = document.createElement('p');
-						p.appendChild(document.createTextNode('Size: ' + sz));
+						p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('size'))} + sz));
 						di.appendChild(p);
 						if (docct.indexOf('image/') === -1){
 							if (w.getAttribute('alt')){
 								p = document.createElement('p');
-								p.appendChild(document.createTextNode('Alt text: ' + w.getAttribute('alt')));
+								p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('alt_text'))} + w.getAttribute('alt')));
 								di.appendChild(p);
 							}
 						} // end of "new in 0.9"
@@ -447,7 +447,7 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 				noperm(menuInfo.frameUrl || '', menuInfo.pageUrl || '', menuInfo.srcUrl || '', currTab.incognito);
 			} else {
 				browser.tabs.executeScript({
-					code: `alert("Apologies, but it didn't work. Firefox says: '${err}'");`
+					code: `alert(${JSON.stringify(browser.i18n.getMessage('apologies_but_it_didn_t_work_firefox_says') + String(err))});`
 				});
 			}
 		});
@@ -534,10 +534,10 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 								})
 								.then((resp) => {
 									if (resp.succeeded == false && resp.result != 'Download canceled by the user'){
-										window.alert('An error occurred while saving the image file. Error message: ' + resp.result + '. Parameters: ' + resp.params);
+										window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_saving_the_image_file_error_message'))} + resp.result + ${JSON.stringify(browser.i18n.getMessage('parameters'))} + resp.params);
 									}
 								})
-								.catch((err) => {alert('An error occurred while saving the image: '+err.message);});
+								.catch((err) => {alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_saving_the_image'))}+err.message);});
 							} else {
 								// Send ArrayBuffer of blob to background script for saving to clipboard
 								blob.arrayBuffer().then((arrbuff) => {
@@ -547,9 +547,9 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 										}
 									}).then((resp) => {
 										if (resp.succeeded == false){
-											window.alert('An error occurred while writing the image to the clipboard: ' + resp.result);
+											window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_writing_the_image_to_the_clipboard'))} + resp.result);
 										}
-									}).catch((err) => {window.alert('An error occurred writing to the clipboard: '+err.message);});	
+									}).catch((err) => {window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_writing_to_the_clipboard'))}+err.message);});	
 								});
 							}
 						}, fmt, qual);
@@ -575,7 +575,7 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 							var qual = parseFloat(fmt.slice(3)) / 100;
 							convert_${menuInfo.targetElementId}(w, u.hostname, pathnm, 'image/jpeg', 'jpg', qual);
 						} else {
-							alert('Sorry, but I did not recognize the desired format from ' + fmt);
+							alert(${JSON.stringify(browser.i18n.getMessage('sorry_but_i_did_not_recognize_the_desired_format_from'))} + fmt);
 						}
 					}
 					'WTF'`
@@ -584,7 +584,7 @@ browser.menus.onClicked.addListener((menuInfo, currTab) => {
 				noperm(menuInfo.frameUrl || '', menuInfo.pageUrl || '', menuInfo.srcUrl || '', currTab.incognito);
 			} else {
 				browser.tabs.executeScript({
-					code: `alert("Apologies, but the quick save didn't work. Firefox says: '${err}'");`
+					code: `alert(${JSON.stringify(browser.i18n.getMessage('apologies_but_the_quick_save_didn_t_work_firefox_says') + String(err))});`
 				});
 			}
 		});
@@ -606,11 +606,11 @@ function standAloneBar(oTab, elSelector){
 	if (oPrefs.btnjpg85 == true) btns.push({params: 'j,0.85', label: 'JPG', span: '85%'});
 	if (oPrefs.btnjpg80 == true) btns.push({params: 'j,0.80', label: 'JPG', span: '80%'});
 	if (oPrefs.btnjpg75 == true) btns.push({params: 'j,0.75', label: 'JPG', span: '75%'});
-	if (oPrefs.btncopy == true) btns.push({params: 'cop', label: '📋', span: null, title: 'Copy to Clipboard in PNG format'});
-	if (oPrefs.btnsaveasie == true) btns.push({params: 'rr', label: '💾', span: 'IE11', title: 'Re-request as legacy browser IE 11'});
-	if (oPrefs.btnanigif == true) btns.push({params: 'anigif', label: 'GIF(V)', span: null, title: 'Send URL to ezGIF'});
-	btns.push({params: 'options', label: '⚙️', span: null, title: 'Open Settings'});
-	btns.push({params: 'close', label: 'X', span: null, title: 'Close bar'});
+	if (oPrefs.btncopy == true) btns.push({params: 'cop', label: '📋', span: null, title: browser.i18n.getMessage('copy_to_clipboard_in_png_format')});
+	if (oPrefs.btnsaveasie == true) btns.push({params: 'rr', label: '💾', span: 'IE11', title: browser.i18n.getMessage('re_request_as_legacy_browser_ie_11')});
+	if (oPrefs.btnanigif == true) btns.push({params: 'anigif', label: 'GIF(V)', span: null, title: browser.i18n.getMessage('send_url_to_ezgif')});
+	btns.push({params: 'options', label: '⚙️', span: null, title: browser.i18n.getMessage('open_settings')});
+	btns.push({params: 'close', label: 'X', span: null, title: browser.i18n.getMessage('close_bar')});
 
 	browser.tabs.insertCSS(oTab.id, {
 			file: cssfile,
@@ -683,11 +683,11 @@ function standAloneBar(oTab, elSelector){
 									})
 									.then((resp) => {
 										if (resp.succeeded == false && resp.result != 'Download canceled by the user'){
-											window.alert('An error occurred while saving the image file. Error message: ' + resp.result + '. Parameters: ' + resp.params);
+											window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_saving_the_image_file_error_message'))} + resp.result + ${JSON.stringify(browser.i18n.getMessage('parameters'))} + resp.params);
 										}
 										if (autoclose) convbtn_standAlone(null); // remove the bar
 									})
-									.catch((err) => {alert('An error occurred while saving the image: '+err.message);});
+									.catch((err) => {alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_saving_the_image'))}+err.message);});
 								} else {
 									// Send ArrayBuffer of blob to background script for saving to clipboard
 									blob.arrayBuffer().then((arrbuff) => {
@@ -702,10 +702,10 @@ function standAloneBar(oTab, elSelector){
 												else cbtn.classList.add('failure');
 											}
 											if (resp.succeeded == false){
-												window.alert('An error occurred while writing the image to the clipboard: ' + resp.result);
+												window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_while_writing_the_image_to_the_clipboard'))} + resp.result);
 											}
 											if (autoclose) convbtn_standAlone(null); // remove the bar
-										}).catch((err) => {window.alert('An error occurred writing to the clipboard: '+err.message);});	
+										}).catch((err) => {window.alert(${JSON.stringify(browser.i18n.getMessage('an_error_occurred_writing_to_the_clipboard'))}+err.message);});	
 									});
 								}
 							}, fmt, qual);
@@ -745,21 +745,21 @@ function standAloneBar(oTab, elSelector){
 								convert_standAlone(w, u.hostname, pathnm, 'image/png', 'copy2clip', 1);
 							} else if (params[0] == 'anigif'){
 								if (pathnm.slice(-5).toLowerCase() == '.webp'){
-									if (confirm('Send image URL to ezgif.com for conversion to animated GIF?')){
+									if (confirm(${JSON.stringify(browser.i18n.getMessage('send_image_url_to_ezgif_com_for_conversion_to_animated_gif'))})){
 										browser.runtime.sendMessage({"newtab": {
 												url: 'https://ezgif.com/webp-to-gif?url='+u
 											}
 										});
 									} 
 								} else if (pathnm.slice(-4).toLowerCase() == '.gif' || pathnm.slice(-5).toLowerCase() == '.gifv') {
-									if (confirm('URL has a .gif/.gifv extension. Send image URL to ezgif.com for conversion to animated GIF anyway?')){
+									if (confirm(${JSON.stringify(browser.i18n.getMessage('url_has_a_gif_gifv_extension_send_image_url_to_ezgif_com_for_conversion_to_'))})){
 										browser.runtime.sendMessage({"newtab": {
 												url: 'https://ezgif.com/webp-to-gif?url='+u
 											}
 										});
 									} 
 								} else {
-									alert('Wrong file type??');
+									alert(${JSON.stringify(browser.i18n.getMessage('wrong_file_type'))});
 								}
 							} else if (params[0] == 'options'){
 								browser.runtime.sendMessage({"options": "show"});
@@ -792,15 +792,15 @@ function standAloneBar(oTab, elSelector){
 						// Create button bar/info panel and position it
 						var di = document.createElement('div'); // start of "new in 0.9"
 						di.id = 'info_standAlone'; 
-						di.title = 'Prefer no automatic display? Click the Options (gear) button to manage the Auto-open setting.';
+						di.title = ${JSON.stringify(browser.i18n.getMessage('prefer_no_automatic_display_click_the_options_gear_button_to_manage_the_aut'))};
 						di.className = 'saveWebPasInfo';
 						var p = document.createElement('p');
-						p.appendChild(document.createTextNode('Location: ' + u.href));
+						p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('location'))} + u.href));
 						di.appendChild(p);
 						p = document.createElement('p');
-						p.appendChild(document.createTextNode('Type: ' + document.contentType.slice(document.contentType.indexOf('/')+1).toUpperCase() + ' (document.contentType=' + document.contentType + ')'));
+						p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('type'))} + document.contentType.slice(document.contentType.indexOf('/')+1).toUpperCase() + ' (document.contentType=' + document.contentType + ')'));
 						di.appendChild(p);
-						var infotext = 'Dimensions: ' + w.naturalWidth + 'px × ' + w.naturalHeight + 'px';
+						var infotext = ${JSON.stringify(browser.i18n.getMessage('dimensions'))} + w.naturalWidth + 'px × ' + w.naturalHeight + 'px';
 						p = document.createElement('p');
 						p.appendChild(document.createTextNode(infotext));
 						di.appendChild(p);
@@ -813,7 +813,7 @@ function standAloneBar(oTab, elSelector){
 							}
 						}
 						p = document.createElement('p');
-						p.appendChild(document.createTextNode('Size: ' + sz));
+						p.appendChild(document.createTextNode(${JSON.stringify(browser.i18n.getMessage('size'))} + sz));
 						di.appendChild(p); // end of "new in 0.9"
 						var d = document.createElement('div');
 						d.id = 'btns_standAlone'; 
@@ -847,7 +847,7 @@ function standAloneBar(oTab, elSelector){
 			noperm(menuInfo.frameUrl || '', menuInfo.pageUrl || '', menuInfo.srcUrl || '', currTab.incognito);
 		} else {
 			browser.tabs.executeScript({
-				code: `alert("Apologies, but it didn't work. Firefox says: '${err}'");`
+				code: `alert(${JSON.stringify(browser.i18n.getMessage('apologies_but_it_didn_t_work_firefox_says') + String(err))});`
 			});
 		}
 	});
@@ -894,7 +894,7 @@ function noperm(urlFrame, urlPage, urlMediaSrc, isPrivate){
 						left: screen.width/2 - 300
 					});
 				} else { // We're good to show it
-					notifier('Content Script Blocked!', 'Resticted (Mozilla) site or sandboxed page. For workarounds, choose popup in the add-on options.');
+					notifier(browser.i18n.getMessage('content_script_blocked'), browser.i18n.getMessage('resticted_mozilla_site_or_sandboxed_page_for_workarounds_choose_popup_in_th'));
 				}
 			});
 			break;

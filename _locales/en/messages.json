@@ -1,0 +1,338 @@
+{
+  "options_for_save_webp_as_png_or_jpeg_v1_5_4": {
+    "message": "Options for Save webP as PNG or JPEG v1.5.4"
+  },
+  "options_for_save_webp_as_png_or_jpeg": {
+    "message": "Options for Save webP as PNG or JPEG"
+  },
+  "menu_item_options": {
+    "message": "Menu Item Options"
+  },
+  "save_changes": {
+    "message": "Save Changes"
+  },
+  "action_performed_by_context_menu_item": {
+    "message": "Action performed by context menu item:"
+  },
+  "plain_click": {
+    "message": "Plain click:"
+  },
+  "show_button_bar": {
+    "message": "Show button bar"
+  },
+  "save_in_png_format": {
+    "message": "Save in PNG format"
+  },
+  "save_in_jpeg_format_100_quality": {
+    "message": "Save in JPEG format, 100% quality"
+  },
+  "save_in_jpeg_format_92_quality": {
+    "message": "Save in JPEG format, 92% quality"
+  },
+  "save_in_jpeg_format_85_quality": {
+    "message": "Save in JPEG format, 85% quality"
+  },
+  "save_in_jpeg_format_80_quality": {
+    "message": "Save in JPEG format, 80% quality"
+  },
+  "save_in_jpeg_format_75_quality": {
+    "message": "Save in JPEG format, 75% quality"
+  },
+  "copy_to_clipboard_in_png_format": {
+    "message": "Copy to Clipboard in PNG format"
+  },
+  "re_request_as_ie_11": {
+    "message": "Re-request as IE 11"
+  },
+  "shift_click": {
+    "message": "Shift+click:"
+  },
+  "ctrl_click": {
+    "message": "Ctrl+click*:"
+  },
+  "on_mac_command_click": {
+    "message": "on Mac, Command+click"
+  },
+  "button_bar_options": {
+    "message": "Button Bar Options"
+  },
+  "download_buttons_to_display": {
+    "message": "Download buttons to display:"
+  },
+  "copy_to_clipboard_as_png": {
+    "message": "Copy to Clipboard as PNG"
+  },
+  "save_as_ie_11": {
+    "message": "Save as IE 11"
+  },
+  "animated_webp_via_ezgif_com": {
+    "message": "Animated WebP (via ezgif.com)"
+  },
+  "auto_close_and_auto_open": {
+    "message": "Auto-close and Auto-open:"
+  },
+  "remove_bar_after_downloading_image": {
+    "message": "Remove bar after downloading image"
+  },
+  "open_bar_automatically_on_stand_alone_web_images": {
+    "message": "Open bar automatically on stand-alone web images"
+  },
+  "image_webp_and_image_avif_only": {
+    "message": "image/webp and image/avif only"
+  },
+  "color_scheme_and_font_size": {
+    "message": "Color scheme and font size:"
+  },
+  "light_background": {
+    "message": "Light background"
+  },
+  "dark_background": {
+    "message": "Dark background"
+  },
+  "button_text": {
+    "message": "Button text:"
+  },
+  "info_panel_text": {
+    "message": "Info panel text:"
+  },
+  "save_dialog_autosave_options": {
+    "message": "Save Dialog / AutoSave Options"
+  },
+  "show_save_as_dialog_each_time": {
+    "message": "Show Save As dialog each time:"
+  },
+  "yes": {
+    "message": "Yes"
+  },
+  "no_auto_save": {
+    "message": "No (Auto-save)"
+  },
+  "follow_my_general_setting_for_downloads": {
+    "message": "Follow my general setting for downloads"
+  },
+  "save_path_options": {
+    "message": "Save Path Options"
+  },
+  "initial_or_autosave_folder_under_your_regular_firefox_downloads_folder": {
+    "message": "Initial or Autosave folder under your regular Firefox downloads folder:"
+  },
+  "let_firefox_choose_autosave_downloads_folder": {
+    "message": "Let Firefox choose (Autosave => Downloads folder)"
+  },
+  "save_webp_sub_folder": {
+    "message": "Save_webP sub-folder"
+  },
+  "future_version_custom_folder_name": {
+    "message": "[Future version] Custom folder name:"
+  },
+  "create_subfolders": {
+    "message": "Create subfolders:"
+  },
+  "no_thanks": {
+    "message": "No thanks"
+  },
+  "each_day": {
+    "message": "Each day"
+  },
+  "each_site_main_host_name": {
+    "message": "Each site (main host name)"
+  },
+  "each_site_image_server_name": {
+    "message": "Each site (image server name)"
+  },
+  "file_name_options": {
+    "message": "File Name Options"
+  },
+  "add_to_file_name": {
+    "message": "Add to file name:"
+  },
+  "original_extension_e_g_png": {
+    "message": "Original extension (e.g., _png)"
+  },
+  "jpeg_quality_e_g_92": {
+    "message": "JPEG Quality (e.g., _92)"
+  },
+  "download_date": {
+    "message": "Download date"
+  },
+  "download_time": {
+    "message": "Download time"
+  },
+  "main_site_host_name": {
+    "message": "(Main site host name)"
+  },
+  "image_server_host_name": {
+    "message": "[Image server host name]"
+  },
+  "download_history_privacy_options": {
+    "message": "Download History Privacy Options"
+  },
+  "keep_saves_from_private_windows_private": {
+    "message": "Keep saves from private windows private:"
+  },
+  "yes_only_show_in_private_window_downloads": {
+    "message": "Yes, only show in private window downloads"
+  },
+  "no_show_in_regular_downloads": {
+    "message": "No, show in regular downloads"
+  },
+  "error_handling_options": {
+    "message": "Error Handling Options"
+  },
+  "when_firefox_won_t_inject_a_critical_script_into_a_page": {
+    "message": "When Firefox won't inject a critical script into a page:"
+  },
+  "open_a_popup_window_with_options": {
+    "message": "Open a popup window with options"
+  },
+  "open_a_tab_with_options": {
+    "message": "Open a tab with options"
+  },
+  "notification_only": {
+    "message": "Notification only"
+  },
+  "fail_silently_like_version_1_4_and_earlier": {
+    "message": "Fail silently (like version 1.4 and earlier)"
+  },
+  "keep_popup_tab_open_after_choosing_a_link": {
+    "message": "Keep popup/tab open after choosing a link"
+  },
+  "host_permission_error_1_5": {
+    "message": "Host Permission Error 1.5"
+  },
+  "permission_to_inject_script_was_denied": {
+    "message": "Permission to inject script was denied"
+  },
+  "open_the_image_in_a_new_tab": {
+    "message": "Open the image in a new tab"
+  },
+  "maybe_image_server_isn_t_restricted": {
+    "message": "(maybe image server isn't restricted?)"
+  },
+  "send_the_image_url_to_ezgif_for_png_conversion": {
+    "message": "Send the image URL to Ezgif for PNG conversion"
+  },
+  "send_the_image_url_to_ezgif_for_jpg_conversion": {
+    "message": "Send the image URL to Ezgif for JPG conversion"
+  },
+  "if_this_is_not_a_mozilla_page_it_might_be_sandboxed_using_content_security_": {
+    "message": "If this is not a Mozilla page, it might be \"sandboxed\" using Content Security Policy. (Fixes subject to potential conflicts with other extensions.)"
+  },
+  "download_the_image_masquerading_as_internet_explorer_11": {
+    "message": "Download the image masquerading as Internet Explorer 11"
+  },
+  "re_request_the_page_without_csp_sandbox": {
+    "message": "Re-request the page without CSP: sandbox"
+  },
+  "re_request_the_image_without_csp_sandbox": {
+    "message": "Re-request the image without CSP: sandbox"
+  },
+  "permission_to_inject_script_was_denied_2": {
+    "message": "Permission to inject script was denied!"
+  },
+  "menu_was_activated_within_a_framed_page_try_right_click_this_frame_open_fra": {
+    "message": "Menu was activated within a framed page. Try right-click > This Frame > Open Frame in New Tab and see whether you can use the add-on there."
+  },
+  "add_on_options": {
+    "message": "Add-on Options:"
+  },
+  "choose_between_popup_tab_simple_notification_or_silent_failure_and_configur": {
+    "message": "Choose between popup, tab, simple notification, or silent failure, and configure auto-closing:"
+  },
+  "open_settings": {
+    "message": "Open Settings"
+  },
+  "need_to_grant_notifications_permission": {
+    "message": "(Need to grant notifications permission)"
+  },
+  "permission_previously_granted": {
+    "message": "(Permission previously granted)"
+  },
+  "on": {
+    "message": " on "
+  },
+  "save_webp_as": {
+    "message": "Save webP as..."
+  },
+  "re_request_as_legacy_browser_ie_11": {
+    "message": "Re-request as legacy browser IE 11"
+  },
+  "send_url_to_ezgif": {
+    "message": "Send URL to ezGIF"
+  },
+  "close_bar": {
+    "message": "Close bar"
+  },
+  "an_error_occurred_while_saving_the_image_file_error_message": {
+    "message": "An error occurred while saving the image file. Error message: "
+  },
+  "parameters": {
+    "message": ". Parameters: "
+  },
+  "an_error_occurred_while_saving_the_image": {
+    "message": "An error occurred while saving the image: "
+  },
+  "an_error_occurred_while_writing_the_image_to_the_clipboard": {
+    "message": "An error occurred while writing the image to the clipboard: "
+  },
+  "an_error_occurred_writing_to_the_clipboard": {
+    "message": "An error occurred writing to the clipboard: "
+  },
+  "send_image_url_to_ezgif_com_for_conversion_to_animated_gif": {
+    "message": "Send image URL to ezgif.com for conversion to animated GIF?"
+  },
+  "url_has_a_gif_gifv_extension_send_image_url_to_ezgif_com_for_conversion_to_": {
+    "message": "URL has a .gif/.gifv extension. Send image URL to ezgif.com for conversion to animated GIF anyway?"
+  },
+  "wrong_file_type": {
+    "message": "Wrong file type??"
+  },
+  "hmm_sorry_problem": {
+    "message": "Hmm, sorry, problem."
+  },
+  "location": {
+    "message": "Location: "
+  },
+  "type": {
+    "message": "Type: "
+  },
+  "type_unknown": {
+    "message": "Type: (unknown)"
+  },
+  "dimensions": {
+    "message": "Dimensions: "
+  },
+  "scaled_to": {
+    "message": " (Scaled to: "
+  },
+  "size": {
+    "message": "Size: "
+  },
+  "alt_text": {
+    "message": "Alt text: "
+  },
+  "sorry_but_i_did_not_recognize_the_desired_format_from": {
+    "message": "Sorry, but I did not recognize the desired format from "
+  },
+  "prefer_no_automatic_display_click_the_options_gear_button_to_manage_the_aut": {
+    "message": "Prefer no automatic display? Click the Options (gear) button to manage the Auto-open setting."
+  },
+  "content_script_blocked": {
+    "message": "Content Script Blocked!"
+  },
+  "resticted_mozilla_site_or_sandboxed_page_for_workarounds_choose_popup_in_th": {
+    "message": "Resticted (Mozilla) site or sandboxed page. For workarounds, choose popup in the add-on options."
+  },
+  "apologies_but_it_didn_t_work_firefox_says": {
+    "message": "Apologies, but it didn't work. Firefox says: "
+  },
+  "apologies_but_the_quick_save_didn_t_work_firefox_says": {
+    "message": "Apologies, but the quick save didn't work. Firefox says: "
+  },
+  "save_webp_as_png_or_jpeg": {
+    "message": "Save webP as PNG or JPEG"
+  },
+  "convert_webp_images_to_png_or_jpeg_with_choice_of_quality_for_downloading_r": {
+    "message": "Convert webP images to PNG or JPEG (with choice of quality) for downloading. Right-click context menu calls up format options overlaid on the image."
+  }
+}

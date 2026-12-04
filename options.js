@@ -124,10 +124,10 @@ browser.storage.local.get("prefs").then( (results) => {
 	}).then((result) => {
 		if (result === false){
 			document.querySelector('input[type="radio"][value="notify"]').setAttribute('perm', 'need-notifications');
-			document.getElementById('notifypermnote').textContent = '(Need to grant notifications permission)';
+			document.getElementById('notifypermnote').textContent = browser.i18n.getMessage('need_to_grant_notifications_permission');
 		} else {
 			document.querySelector('input[type="radio"][value="notify"]').setAttribute('perm', 'okay');
-			document.getElementById('notifypermnote').textContent = '(Permission previously granted)';
+			document.getElementById('notifypermnote').textContent = browser.i18n.getMessage('permission_previously_granted');
 		}
 	});
 }).catch((err) => {
@@ -360,7 +360,7 @@ function optionalPerm(evt){
 			}
 		} else {
 			evt.target.setAttribute('perm', 'have-notifications');
-			document.getElementById('notifypermnote').textContent = '(Permission previously granted)';
+			document.getElementById('notifypermnote').textContent = browser.i18n.getMessage('permission_previously_granted');
 		}
 	})
 }
